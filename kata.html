@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>DOSSIER 0M-7 — Décodeur Morse</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Special+Elite&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dossier">
+  <div class="stamp">CLASSIFIÉ</div>
+  <span class="eyebrow">Dossier N° 0M-7 — Usage interne</span>
+  <h1>Décodeur Morse</h1>
+  <p class="subtitle">Instrument de chiffrement de campagne. Saisissez un message pour le convertir en code, ou décodez un signal reçu.</p>
+
+  <div class="section">
+    <div class="section-head">
+      <span class="section-title">① Chiffrer un message</span>
+      <div class="lamp-wrap"><span class="lamp" id="lampA"></span> SIGNAL</div>
+    </div>
+    <textarea id="frInput" placeholder="Écrivez votre message en français…" autocomplete="off"></textarea>
+    <button id="btnmorse" class="arrow">▼ traduit en morse ▼</button>
+    <div class="output" id="morseOutput" placeholder="— · — — · —"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <span class="section-title">② Déchiffrer un signal</span>
+      <div class="lamp-wrap"><span class="lamp" id="lampB"></span> SIGNAL</div>
+    </div>
+    <textarea id="morseInput" placeholder="Saisissez le morse (espace entre lettres, / entre mots)…" autocomplete="off"></textarea>
+    <button id="btnfr" class="arrow">▼ traduit en français ▼</button>
+    <div class="output" id="frOutput" placeholder="message décodé"></div>
+  </div>
+
+  <footer>Détruire après lecture — Agence de renseignement fictive</footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
